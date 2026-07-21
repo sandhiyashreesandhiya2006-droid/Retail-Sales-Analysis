@@ -167,16 +167,19 @@ Algorithm:
 # 📷 Project Screenshots
 
 
-> <img width="611" height="338" alt="Screenshot 2026-07-21 160550" src="https://github.com/user-attachments/assets/b6be989d-151a-4ae7-9d42-ad7102da76b7" />
+> <img width="611" height="338" alt="Screenshot 2026-07-21 160550" src="https://github.com/user-attachments/assets/844741ca-a8bd-4c3a-8d5b-80fadce10069" />
 
 
-> <img width="599" height="335" alt="Screenshot 2026-07-21 160622" src="https://github.com/user-attachments/assets/700b6bf6-0c77-4779-a0f4-2f322a77884b" />
+> <img width="599" height="335" alt="Screenshot 2026-07-21 160622" src="https://github.com/user-attachments/assets/93dfc161-5f03-47d4-bc01-cb0b3f3a4604" />
 
 
-<img width="608" height="340" alt="Screenshot 2026-07-21 160637" src="https://github.com/user-attachments/assets/ab33b335-f24b-4fe4-baec-3f52c01fe33c" />
+
+<<img width="608" height="340" alt="Screenshot 2026-07-21 160637" src="https://github.com/user-attachments/assets/9070406b-4b72-442c-ac53-fdd3afd010d2" />
 
 
-<img width="607" height="340" alt="Screenshot 2026-07-21 160654" src="https://github.com/user-attachments/assets/f974d9d2-ecf2-447d-943e-bd2a35986cfd" />
+
+<<img width="607" height="340" alt="Screenshot 2026-07-21 160654" src="https://github.com/user-attachments/assets/0734679f-1e95-466a-81eb-63fa278d1b5b" />
+
 
 ---
 # 🚀 Future Improvements
