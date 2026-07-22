@@ -207,4 +207,5 @@ https://www.linkedin.com/in/sandhiya-shree-s
 
 ---
 
-# ⭐ If you like this project, don't forget to star the reposito
+# ⭐ If you like this project, don't forget to star the repository
+
